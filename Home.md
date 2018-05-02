@@ -1,0 +1,1 @@
+Welcome to the automated_junos_show_commands_collection_with_appformix_saltstack wiki!
