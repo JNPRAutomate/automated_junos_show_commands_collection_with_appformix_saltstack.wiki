@@ -1,4 +1,3 @@
-# Demo overview:  
 Appformix is used for network devices monitoring.  
 Appformix send webhook notifications to SaltStack.   
 The webhook notifications provides the device name and other details.  
